@@ -1,0 +1,2 @@
+To view the pdf of the product backlog which is stored on Google Drive, click on the following link:
+[View the Product Backlog](https://drive.google.com/file/d/1f21bnlEPXVk8OZ3pdSszHW47plq6qHal/view?usp=sharing)
