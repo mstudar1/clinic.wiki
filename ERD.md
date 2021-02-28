@@ -1,0 +1,1 @@
+To view the pdf of the ERD which is stored on Google Drive, click on the following link: [View the ERD](https://drive.google.com/file/d/1FWXxAc2PMpTcowi-6AZ5IavEArVqKEY-/view?usp=sharing)
