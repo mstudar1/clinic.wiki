@@ -1,1 +1,1 @@
-To view the pdf of the Relational Schema which is stored on Google Drive, click on the following link: [Relational Schema](https://drive.google.com/file/d/1c_W4Xf4gJp3Luzn42LGCdQotGqUSBWGv/view?usp=sharing).
+To view the pdf of the Relational Schema which is stored on Google Drive, click on the following link: [Relational Schema](https://drive.google.com/file/d/1nPajVamGA2sA73TjW21hXnuKSMdZLrnj/view?usp=sharing).
